@@ -517,9 +517,6 @@ export class LinakDeskCard extends LitElement {
         position: relative;
         overflow: hidden;
         padding: 14px;
-        border-radius: 14px;
-        background: var(--card-background-color, #1c2028);
-        border: 1px solid var(--divider-color, rgba(255, 255, 255, 0.07));
       }
 
       ha-card::after {
